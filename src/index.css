@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+:root {
+  --reva-bg: #0c0a0e;
+  --reva-surface-1: #16121c;
+  --reva-surface-2: #1f1a28;
+  --reva-surface-3: #2a2235;
+  --reva-lilac: #c9a8f5;
+  --reva-pink: #ff7eb3;
+  --reva-gold: #e8b84b;
+  --reva-green: #4ecdc4;
+  --reva-red: #ff6b6b;
+  --reva-cream: #f5eef8;
+  --reva-muted: #7a6e8a;
+  --reva-border: #2e2640;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  background: var(--reva-bg);
+  color: var(--reva-cream);
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-syne {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+}
+
+.fabric-shine {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.18) 0%,
+    transparent 45%,
+    rgba(0, 0, 0, 0.08) 100%
+  );
+}
+
+.fabric-weave {
+  background-image:
+    repeating-linear-gradient(45deg, transparent, transparent 3px, rgba(255, 255, 255, 0.04) 3px, rgba(255, 255, 255, 0.04) 4px),
+    repeating-linear-gradient(-45deg, transparent, transparent 3px, rgba(0, 0, 0, 0.03) 3px, rgba(0, 0, 0, 0.03) 4px);
+}
+
+.fabric-denim {
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(255, 255, 255, 0.06) 2px, rgba(255, 255, 255, 0.06) 3px),
+    repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0, 0, 0, 0.04) 2px, rgba(0, 0, 0, 0.04) 3px);
+}
+
+.fabric-silk {
+  background: linear-gradient(
+    105deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.2) 45%,
+    rgba(255, 255, 255, 0.05) 55%,
+    transparent 70%
+  );
+  background-size: 200% 100%;
+  animation: silk-shimmer 3s ease-in-out infinite;
+}
+
+.fabric-linen {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.05) 0px,
+    rgba(255, 255, 255, 0.05) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+.fabric-chiffon {
+  background-image: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.12) 0%, transparent 50%);
+}
+
+.fabric-leather {
+  background-image: radial-gradient(ellipse at 20% 80%, rgba(0, 0, 0, 0.15) 0%, transparent 50%);
+}
+
+.fabric-metal {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, transparent 40%, rgba(255, 255, 255, 0.15) 100%);
+}
+
+@keyframes silk-shimmer {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 8px rgba(201, 168, 245, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(201, 168, 245, 0.6); }
+}
+
+.swatch-hover {
+  transition: transform 0.2s ease;
+}
+
+.phone-frame {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100%;
+  border-left: 1.5px solid var(--reva-border);
+  border-right: 1.5px solid var(--reva-border);
+}
+
+@media (min-width: 431px) {
+  body {
+    background: #08060a;
+  }
+
+  .phone-frame {
+    border-radius: 32px;
+    border: 1.5px solid var(--reva-border);
+    margin-top: 16px;
+    margin-bottom: 16px;
+    min-height: calc(100% - 32px);
+    overflow: hidden;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--reva-border);
+  border-radius: 4px;
+}
